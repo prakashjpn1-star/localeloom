@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "translation_revision": "books-due-hi-r1",
+  "source_message_id": "books_due",
+  "source_revision": "catalogue-en-r1",
+  "locale_policy": {
+    "locale_id": "hi-IN",
+    "policy_revision": "hi-demo-r1",
+    "plural_rule": "ZERO_ONE_OTHER"
+  },
+  "variables": [
+    {
+      "variable_id": "count",
+      "type": "INTEGER"
+    }
+  ],
+  "nodes": [
+    {
+      "kind": "PLURAL",
+      "control_id": "copies",
+      "variable_id": "count",
+      "cases": [
+        {
+          "key": "zero",
+          "nodes": [
+            {
+              "kind": "VARIABLE",
+              "variable_id": "count"
+            },
+            {
+              "kind": "TEXT",
+              "text": " किताबें बाकी हैं।"
+            }
+          ]
+        },
+        {
+          "key": "one",
+          "nodes": [
+            {
+              "kind": "VARIABLE",
+              "variable_id": "count"
+            },
+            {
+              "kind": "TEXT",
+              "text": " किताब बाकी है।"
+            }
+          ]
+        },
+        {
+          "key": "other",
+          "nodes": [
+            {
+              "kind": "VARIABLE",
+              "variable_id": "count"
+            },
+            {
+              "kind": "TEXT",
+              "text": " किताबें बाकी हैं।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

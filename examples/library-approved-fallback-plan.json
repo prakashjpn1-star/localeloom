@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "release_revision": "library-r1",
+  "branch_id": "library-main",
+  "source_revision": "catalogue-en-r1",
+  "required_locales": [
+    "hi-IN",
+    "en-IN",
+    "en-demo"
+  ],
+  "required_message_ids": [
+    "books_due"
+  ],
+  "fallbacks": [
+    {
+      "requested_locale": "en-demo",
+      "source_locale": "en-IN",
+      "scope_message_id": "books_due",
+      "approval_id": "fallback-1",
+      "reason": "The fictional demo desk explicitly approved the same English wording."
+    }
+  ]
+}

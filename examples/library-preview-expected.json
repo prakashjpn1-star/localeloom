@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "HAND_DERIVED_EXPECTATION",
+  "translation_revision": "books-due-hi-r1",
+  "arguments": {
+    "count": "2"
+  },
+  "selected_path": [
+    "copies",
+    "other"
+  ],
+  "rendered_text": "2 किताबें बाकी हैं।"
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/prakashjpn1-star/localeloom/blob/main/schemas/preview-expectation.schema.json",
+  "title": "LocaleLoom preview expectation",
+  "description": "Static expected rendering for the original library-kiosk example. Unicode text is preserved exactly.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "kind": {
+      "const": "HAND_DERIVED_EXPECTATION"
+    },
+    "translation_revision": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "arguments": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "string",
+          "pattern": "^(0|-?[1-9][0-9]*)$"
+        }
+      },
+      "required": [
+        "count"
+      ],
+      "additionalProperties": false
+    },
+    "selected_path": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+      },
+      "maxItems": 32,
+      "minItems": 1
+    },
+    "rendered_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "translation_revision",
+    "arguments",
+    "selected_path",
+    "rendered_text"
+  ],
+  "additionalProperties": false
+}
